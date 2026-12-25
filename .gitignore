@@ -8,3 +8,8 @@ coverage/
 .env.local
 junit.xml
 sanity.log
+
+# >>> boff managed (do not edit)
+# bun check -i results (Bun 1.5.0+)
+*.tsbuildinfo
+# <<< boff managed
